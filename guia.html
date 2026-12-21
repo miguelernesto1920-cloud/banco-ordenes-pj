@@ -1,0 +1,79 @@
+<!DOCTYPE html> <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"> <title>Presentación, uso del banco y estructura de la orden</title> <meta name="claude:search" content="Guía de uso del banco de órdenes de policía judicial: finalidad, uso en el SPOA, reserva de datos, control judicial de las actividades y estructura de la orden."> <meta name="description" content="Guía de uso del banco de órdenes de policía judicial: finalidad, uso en el SPOA, reserva de datos, control judicial de las actividades y estructura de la orden."> <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#e9edf2);--mut:light-dark(#4f5b67,#a6b0bb);--line:light-dark(#dde2e8,#27303a);--soft:light-dark(#f4f6f8,#171d24);--acc:#ffd84a;--accink:#101418;--blue:light-dark(#0b4f8a,#7fb6ea);--red:light-dark(#b3121c,#ff8a8f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue)}h1,h2,h3{line-height:1.15;margin:1.4em 0 .5em}h1{font-size:clamp(28px,4vw,40px);font-weight:800;margin-top:.3em}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+header.top{background:#101418;color:#fff;padding:14px 0}header.top a{color:#fff;text-decoration:none;font-weight:700}header.top small{color:#c3ccd5;margin-left:10px}
+.crumb{font-size:14px;color:var(--mut);margin-top:22px}.crumb a{color:var(--mut)}
+table{border-collapse:collapse;width:100%;margin:12px 0}td,th{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+.scroll{overflow-x:auto}
+dl.ficha{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);border-top:1px solid var(--line);margin:16px 0}
+dl.ficha dt,dl.ficha dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line)}dl.ficha dt{font-weight:700;padding-right:12px}
+dl.ficha dd p{margin:0 0 .4em}
+.ctrl{display:inline-block;padding:2px 10px;border-radius:4px;font-weight:700;font-size:14px;background:var(--soft)}
+.ctrl.prev,.ctrl.post{background:var(--acc);color:var(--accink)}
+.objeto{border:2px solid var(--ink);border-radius:6px;padding:16px 18px;margin:10px 0 6px;background:var(--bg)}
+.objeto p{margin:0 0 .8em}.objeto p:last-child{margin:0}
+.campo{color:var(--red);font-weight:700}
+.bar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:24px}
+button{font:inherit;font-weight:700;min-height:44px;padding:0 18px;border-radius:6px;border:2px solid var(--ink);background:var(--acc);color:var(--accink);cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.nav{display:flex;justify-content:space-between;gap:12px;margin:34px 0 50px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:16px}
+.aviso{background:var(--soft);border-left:5px solid var(--acc);padding:10px 14px;margin:14px 0;font-size:15px}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px;padding:18px 0 40px}
+@media(max-width:600px){dl.ficha{grid-template-columns:1fr}dl.ficha dt{border-bottom:0;padding-bottom:0}table{font-size:13px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body> <header class="top"><div class="wrap"><a href="index.html">Banco de órdenes de policía judicial</a><small>Textos modelo</small></div>
+</header> <main class="wrap"><div class="crumb"><a href="index.html">Índice</a></div>
+<h1>Presentación, uso del banco y estructura de la orden</h1>
+<h2 id="presentación-y-uso-del-banco">1. Presentación y uso del banco</h2>
+<h2 id="finalidad">1.1. Finalidad</h2>
+<p>Este banco reúne textos modelo para el campo «Objeto» de las órdenes a la policía judicial en investigaciones por delitos contra la vida y la integridad personal.</p>
+<p>El objetivo es estandarizar las órdenes, reducir los errores de redacción y asegurar que cada actividad tenga un objeto concreto que permita controlar su cumplimiento y que sirva de soporte en juicio.</p>
+<h2 id="cómo-usar-los-modelos-en-el-spoa">1.2. Cómo usar los modelos en el SPOA</h2>
+<ul> <li><p>Seleccionar en el catálogo del SPOA la actividad indicada en la ficha de cada modelo (campo «Actividad en el SPOA»). Confirmar que la actividad exista con ese nombre en el catálogo.</p>
+</li>
+ <li><p>Copiar el texto del objeto y reemplazar todos los campos entre corchetes. No dejar ningún corchete en la orden expedida.</p>
+</li>
+ <li><p>Los corchetes que empiezan por «PÁRRAFO OPCIONAL», «SI…» o «REPETIR…» son instrucciones: usar o suprimir el párrafo según el caso y borrar la instrucción.</p>
+</li>
+ <li><p>Revisar el campo «Control judicial» de la ficha antes de expedir la orden (numeral 1.5).</p>
+</li>
+ <li><p>Fijar el término según la complejidad de la actividad. En las órdenes de citación, el término debe vencer antes de la fecha de la audiencia.</p>
+</li>
+ <li><p>Registrar una actividad por numeral. Si una orden contiene varias actividades, ordenarlas en secuencia lógica: primero la consulta en la Registraduría, luego el álbum y después el reconocimiento; primero la copia espejo y después el cotejo morfológico.</p>
+</li>
+ <li><p>Verificar que el grupo y el servidor de policía judicial responsable correspondan al caso.</p>
+</li>
+ <li><p>Revisar la lista de chequeo del Anexo B antes de enviar la orden a firma del fiscal.</p>
+</li>
+ </ul><h2 id="reserva-y-protección-de-datos">1.3. Reserva y protección de datos</h2>
+<p>Los modelos no contienen nombres, números de identificación, direcciones, teléfonos, correos personales ni códigos únicos de investigación reales. Al usar los modelos, los datos del caso se incorporan solo en la orden expedida en el SPOA. Este documento no debe circular con datos de casos concretos, porque la información de la indagación es reservada.</p>
+<h2 id="advertencias-de-verificación">1.4. Advertencias de verificación</h2>
+<p>Antes de citar en una orden o en una audiencia una norma o una sentencia mencionada en este banco, verificar su texto vigente en la fuente oficial. Las notas que dicen «verificar» señalan puntos que no se han contrastado con el texto oficial. También deben verificarse las siglas de bases y sistemas usadas en los modelos (RNPEC, SUCOBA, CELAC, Watson).</p>
+<h2 id="control-judicial-de-las-actividades">1.5. Control judicial de las actividades</h2>
+<p>La ficha de cada modelo incluye el campo «Control judicial», que indica si la actividad puede ser dispuesta directamente por el fiscal o si requiere la intervención del juez de control de garantías:</p>
+<ul> <li><p><strong>No requiere.</strong> Actividades que no afectan derechos fundamentales: entrevistas, inspección de lugares públicos, consulta de información de acceso público, solicitud de informes periciales sobre elementos recolectados legalmente. Las ordena el fiscal.</p>
+</li>
+ <li><p><strong>Control posterior.</strong> Actividades que el fiscal ordena y que, una vez realizadas, deben someterse a control de legalidad ante el juez de control de garantías dentro del término legal (art. 237 CPP), como el registro y allanamiento o la recuperación de información de dispositivos (art. 236 CPP).</p>
+</li>
+ <li><p><strong>Autorización previa.</strong> Actividades que afectan derechos fundamentales y que solo pueden realizarse con autorización previa del juez de control de garantías (art. 246 CPP), como la búsqueda selectiva en bases de datos que contienen información reservada del indiciado (art. 244 CPP; C-336 de 2007) o la obtención de muestras del imputado sin su consentimiento (art. 249 CPP).</p>
+</li>
+ </ul><p>Cuando la ficha indica que la necesidad de control depende de las circunstancias, las notas explican el criterio. Ante la duda, consultar con el fiscal antes de expedir la orden.</p>
+<h2 id="estructura-de-la-orden-de-policía-judicial">2. Estructura de la orden de policía judicial</h2>
+<p>Las órdenes siguen la estructura del formato generado por el SPOA. Los campos son los siguientes:</p>
+<div class="scroll"><table> <colgroup> <col style="width: 25%"/> <col style="width: 44%"/> <col style="width: 29%"/> </colgroup> <thead> <tr class="header"> <th><strong>Campo</strong></th> <th><strong>Contenido</strong></th> <th><strong>Punto de control</strong></th> </tr>
+ </thead> <tbody> <tr class="odd"> <td>1. Código único de investigación</td> <td>CUI de 21 dígitos: departamento, municipio, entidad, unidad receptora, año y consecutivo.</td> <td>Confirmar que corresponde a la carpeta.</td> </tr>
+ <tr class="even"> <td>2. Delito</td> <td>Delito y artículo del Código Penal.</td> <td>Actualizar si cambió la calificación jurídica.</td> </tr>
+ <tr class="odd"> <td>3. Organismo de policía judicial</td> <td>Entidad a la que se dirige la orden (p. ej., Policía Nacional – SIJIN o DIJIN, o grupo investigativo de la Fiscalía).</td> <td>Que coincida con el grupo asignado al caso.</td> </tr>
+ <tr class="even"> <td>4. Orden de</td> <td>Funcionario que expide la orden.</td> <td>—</td> </tr>
+ <tr class="odd"> <td>Actividades</td> <td>Por cada actividad: nombre según el catálogo, objeto y término en días.</td> <td>Objeto concreto, sin errores, con todos los campos completos.</td> </tr>
+ <tr class="even"> <td>5. Datos del fiscal</td> <td>Fiscalía, unidad, dirección, teléfono y correo del despacho.</td> <td>Datos de contacto actualizados.</td> </tr>
+ <tr class="odd"> <td>6. Grupo o servidor responsable</td> <td>Entidad, grupo, seccional, nombre, identificación y correo del investigador.</td> <td>Investigador asignado y correo correcto.</td> </tr>
+ </tbody> </table></div>
+<p>Fundamento general: el fiscal dirige la investigación y la policía judicial la ejecuta conforme al programa metodológico (arts. 200, 205 y 207 Ley 906 de 2004). Cada orden debe responder a una hipótesis del programa metodológico.</p>
+<div class="nav"><a href="index.html">← Índice</a></div>
+</main> <footer><div class="wrap">Versión web del «Banco de órdenes de policía judicial modelo». Material de referencia, no oficial. Los textos son modelos sin datos de casos; los campos entre corchetes se reemplazan en el SPOA antes de expedir la orden. Toda orden es un borrador sujeto a revisión y firma del fiscal.</div>
+</footer> </body></html>
